@@ -1,0 +1,4 @@
+{"messages":[{"role":"user","content":"What is Qiskit?"},{"role":"assistant","content":"Qiskit is a software development kit for building, simulating, and running quantum circuits."}]}
+{"messages":[{"role":"user","content":"What does QAOA do?"},{"role":"assistant","content":"QAOA is a hybrid quantum-classical algorithm for approximate combinatorial optimization."}]}
+{"messages":[{"role":"user","content":"What is VQE used for?"},{"role":"assistant","content":"VQE estimates low-energy states of a quantum system by optimizing a parameterized circuit with a classical optimizer."}]}
+{"messages":[{"role":"user","content":"What is a quantum circuit?"},{"role":"assistant","content":"A quantum circuit is a sequence of quantum gates and measurements applied to qubits."}]}
