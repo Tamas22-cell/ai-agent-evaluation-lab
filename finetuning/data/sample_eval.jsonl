@@ -1,0 +1,2 @@
+{"messages":[{"role":"user","content":"What is a qubit?"},{"role":"assistant","content":"A qubit is a quantum information unit that can be represented by a superposition of basis states."}]}
+{"messages":[{"role":"user","content":"What is the classical optimizer's role in VQE?"},{"role":"assistant","content":"It updates circuit parameters using measured energies, repeating the quantum evaluation until the objective is minimized."}]}
