@@ -80,6 +80,10 @@ python -m streamlit run app.py
 
 Dashboard: http://localhost:8501
 
+## Optional local LoRA / QLoRA practice
+
+A separate local PEFT exercise is available in [`finetuning/`](finetuning/README.md). It trains an adapter only and leaves the hosted evaluation app unchanged. The included sample data is for pipeline practice, not model-quality claims.
+
 ## Automated Testing
 
 ```bash
