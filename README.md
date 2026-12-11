@@ -1,5 +1,7 @@
 # AI Agent Evaluation Lab
 
+[![AI Agent Evaluation Lab — portfolio overview](assets/evaluation-lab.svg)](https://ai-engineering-cloud-platform.vercel.app/)
+
 An AI engineering platform for evaluating local
 large language models, performance, accuracy,
 RAG capabilities, and tool calling.
