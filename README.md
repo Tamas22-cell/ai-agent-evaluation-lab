@@ -98,6 +98,18 @@ Unit tests: 7 passed.
 Results represent the initial limited test suite
 and do not establish general model reliability.
 
+## Related cloud Evaluation Lab
+
+The companion [AI Engineering Cloud Platform](https://github.com/Tamas22-cell/ai-engineering-cloud-platform) extends the evaluation portfolio with dataset-aware regression benchmarking, LoRA / QLoRA GPU-worker workflows, SHA-256 adapter manifests, held-out report import, model registry, authenticated metric persistence and PostgreSQL readback.
+
+On 2026-12-11, the cloud platform's LoRA workflow was verified through production JSON import, model registration, experiment creation, metric persistence/readback and run completion using Qwen2.5-0.5B-LoRA (PEFT). The imported report recorded exact_match = 0.0 on two samples; this verifies the workflow, not general model quality. External report authenticity and QLoRA GPU execution remain unverified.
+
+- [Live cloud platform — MLOps](https://ai-engineering-cloud-platform.vercel.app/)
+- [Adapter evaluation implementation and GPU worker guide](https://github.com/Tamas22-cell/ai-engineering-cloud-platform/tree/main/backend/gpu_worker)
+- [PR #87](https://github.com/Tamas22-cell/ai-engineering-cloud-platform/pull/87) and [PR #88](https://github.com/Tamas22-cell/ai-engineering-cloud-platform/pull/88)
+
+These capabilities are implemented in the companion cloud platform, not the standalone Streamlit lab. This section documents the relationship without claiming that the standalone application runs the adapter pipeline.
+
 ## Roadmap
 
 - Semantic evaluation
